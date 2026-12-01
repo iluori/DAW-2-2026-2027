@@ -6,8 +6,8 @@ El objetivo es aprender los fundamentos necesarios para integrar inteligencia ar
 
 ## Ejercicios
 
-| Ejercicio | Descripción | Documentación |
-|---|---|---|
+| Ejercicio | Descripción 
+|---|---|
 | Ejercicio 01 | Diseño de un asistente de IA para un restaurante
 | Ejercicio 03 | Introducción a las peticiones HTTP con cURL | 
 | Ejercicio 04 | Autenticación en APIs y uso de tokens 
